@@ -1,0 +1,13 @@
+name: PR
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    uses: FossifyOrg/.github/.github/workflows/pr.yml@main
+    with:
+      test_task: build
+      run_detekt: false
+      run_lint: false
